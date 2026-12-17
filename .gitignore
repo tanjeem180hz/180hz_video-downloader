@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tools/*.zip
+tools/*.sha256
+tools/SHA2-256SUMS
+tools/linux/
+tools/win/*.exe
