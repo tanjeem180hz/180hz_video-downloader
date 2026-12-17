@@ -1,0 +1,12 @@
+{
+  "version": "3.8.0",
+  "versionCode": 380,
+  "minRequiredVersion": "2.2.0",
+  "releaseDate": "2026-12-17",
+  "appName": "180Hz Downloader",
+  "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
+  "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
+  "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
+  "changelog": "v3.8.0: new 180Hz logo, design refresh, Ctrl+V anywhere, Enter check/download, drag-drop link, keyboard shortcuts, speed/ETA pills, Retry failed, optional open-folder-after-complete.",
+  "releaseNotes": "v3.8.0: Opens in its own app window. New design loads fresh. Updates restart automatically."
+}
