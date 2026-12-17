@@ -1,2 +1,78 @@
-# 180hz_video-downloader
-First use then talk about this.
+<p align="center"><img src="assets/logo.svg" alt="180Hz Video Downloader logo" width="128" height="128"/></p>
+
+# 180Hz Downloader
+
+<p align="center"><em>First use then talk about this.</em></p>
+
+<p align="center">The next-generation, resolution-agnostic lossless media download app with a futuristic dark-studio interface (PEAK/8K), custom folder selection, and live GitHub auto-updates.</p>
+
+<p align="center">
+  <a href="https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe"><strong>Download Setup (180HzDownloaderSetup.exe)</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe"><strong>Download Portable (180HzDownloader.exe)</strong></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v3.8.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 3.8.0" />
+  <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
+  <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
+  <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
+  <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
+</p>
+
+---
+
+## What's new in v3.8.0
+
+- **New 180Hz logo everywhere:** dark rounded square, amber download arrow and tray, white **180** with amber **Hz** — in the titlebar, sidebar, tray icon, app/installer icons and shortcuts, browser extension and this README.
+- **Clearer, calmer design:** better type scale and spacing, consistent buttons/cards/inputs, visible focus and hover states, polished clipboard banner, empty/loading/error states and a layout that fits small app windows. Plain English + Bangla wording throughout.
+- **Faster to use:** press **Ctrl+V anywhere** to paste a link, **Enter** to check/download, **drag and drop** a link onto the window, **?** for keyboard shortcuts, **Ctrl+K** to jump to the link box, **Alt+1–6** to switch sections.
+- **Clearer downloads:** speed and time-left pills, a **Retry** button on failed items, and an optional **open folder when a download finishes** setting.
+- Every existing path was re-checked: single, playlist, batch, clip, converter, schedule, history, settings, extension, auto-update restart, folder-skip and duplicate handling.
+
+## Features
+
+- **PEAK / 8K quality:** bit-exact 4K + 8K lossless video where available, with HDR support.
+- **Studio MP3 audio:** 320 kbps MP3 extraction for music.
+- **Purpose presets:** PC best MP4, phone 720p, music MP3, and save-space 480p.
+- **Controlled downloads:** YouTube, Instagram, Facebook and more — paste a link, check it, pick quality, download.
+- **Playlist and batch:** download whole playlists or many links at once.
+- **Clip and converter:** trim clips and convert media without leaving the app.
+- **Schedule:** plan downloads for later, with history search to find past downloads.
+- **Clipboard friendly:** copy a link and the app offers to use it; Ctrl+V works anywhere in the window.
+- **Custom folders:** choose where each download goes, with duplicate handling.
+- **Browser extension:** send links from your browser straight to the app.
+- **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts itself after updating.
+- **1-click installer** or a **portable** single-file edition — your choice.
+
+## Download
+
+| Edition | File | Link |
+| --- | --- | --- |
+| Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
+| Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
+
+Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
+
+Version info for auto-update: https://raw.githubusercontent.com/tanjeem180hz/180hz_video-downloader/main/version.json
+
+## Screenshots
+
+The app opens in its own window with a dark-studio interface: a sidebar for sections (download, playlist/batch, clip, converter, schedule, history, settings), purpose preset cards, a large link box with clipboard banner, and a downloads panel with speed/ETA pills and a status bar. Screenshots will be added here — the logo above shows the v3.8.0 amber-on-dark identity used across the app.
+
+## How to use
+
+1. Download the Setup or Portable edition above (Windows 10 / 11).
+2. Open 180Hz Downloader.
+3. Paste a video link with **Ctrl+V** (or drag and drop it onto the window).
+4. Pick a purpose preset or quality, then press **Enter** / Download.
+5. Find finished files in your chosen folder — or turn on "open folder when a download finishes" in Settings.
+
+## Support
+
+- Bugs and requests: use this repository's **Issues** tab.
+- Questions and ideas: use the **Discussions** tab.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
