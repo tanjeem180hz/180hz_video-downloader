@@ -1,0 +1,59 @@
+{
+  "name": "180hz-downloader",
+  "version": "3.9.0",
+  "description": "180Hz Downloader \u2014 paste a link, press Download.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/core.test.js",
+    "dist:win": "electron-builder --win portable --x64"
+  },
+  "keywords": [],
+  "author": "Muhammad Tanjeem",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.tanjeem180hz.downloader",
+    "productName": "180Hz Downloader",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/icon.png",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "tools/win",
+        "to": "tools",
+        "filter": [
+          "yt-dlp.exe",
+          "ffmpeg.exe",
+          "ffprobe.exe",
+          "FFMPEG-README.txt",
+          "YT-DLP-LICENSE.txt"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "180HzDownloader-3.9.0-portable.exe"
+    },
+    "compression": "normal"
+  }
+}
