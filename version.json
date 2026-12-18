@@ -1,12 +1,12 @@
 {
-  "version": "3.9.0",
-  "versionCode": 390,
+  "version": "3.9.1",
+  "versionCode": 391,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-18",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v3.9.0: frontend design update - navy sidebar with collapse toggle, pill purpose presets, 48px controls, soft preview with skeleton state, amber shimmer progress and status bar. Same C# backend and APIs: single, playlist, batch, clip, converter, schedule, history, settings, extension, update and duplicate handling unchanged.",
-  "releaseNotes": "v3.9.0: New frontend design loads fresh (cache v390). Same backend, same workflow.",
+  "changelog": "v3.9.1: full black design is now the default - black surfaces, amber accents, monospace labels, same backend and workflow.",
+  "releaseNotes": "v3.9.1: Converted fully to the original black design (cache v391). Same backend, same workflow.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe"
 }

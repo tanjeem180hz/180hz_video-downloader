@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v3.9.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 3.9.0" />
+  <img src="https://img.shields.io/badge/Version-v3.9.1-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 3.9.1" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
@@ -22,7 +22,7 @@
 
 ---
 
-## What's new in v3.9.0
+## What's new in v3.9.1
 
 - **New frontend design:** navy sidebar with collapse toggle, pill purpose presets, larger controls, soft preview with skeleton loading, amber shimmer progress and a refreshed status bar.
 - **Same backend workflow:** download, playlist/batch, clip, converter, schedule, history, settings, extension and auto-update all work as before.
