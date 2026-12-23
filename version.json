@@ -1,12 +1,13 @@
 {
-  "version": "3.9.2",
-  "versionCode": 392,
+  "version": "4.0.0",
+  "versionCode": 400,
   "minRequiredVersion": "2.2.0",
-  "releaseDate": "2026-12-18",
+  "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v3.9.2: full black design is now the default - black surfaces, amber accents, monospace labels, same backend and workflow.",
-  "releaseNotes": "v3.9.2: Converted fully to the original black design (cache v391). Same backend, same workflow.",
-  "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe"
+  "changelog": "v4.0.0: Windows + Linux. New Linux edition (Python backend, same UI, yt-dlp + ffmpeg) ships as 180HzDownloader-linux-x64.tar.gz alongside the Windows Setup/Portable exe.",
+  "releaseNotes": "v4.0.0: Windows and Linux releases. Linux: extract the tarball, run ./install.sh (needs python3 + ffmpeg; yt-dlp auto-downloads if missing).",
+  "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
+  "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
