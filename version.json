@@ -1,13 +1,13 @@
 {
-  "version": "4.3.1",
-  "versionCode": 431,
+  "version": "4.3.2",
+  "versionCode": 432,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.3.1: 8K download fix — AV1/VP9 8K now merges correctly (mkv), plus an always-download fallback chain (8K to 4K to 1440p to 1080p to best) so a failed format never stops the download.",
-  "releaseNotes": "v4.3.1: 8K fix + always-download fallback. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.3.2: True-max analyze + download \u2014 removed the forced YouTube player-client list that capped 8K videos at 1080p; default clients with JS runtime/EJS now expose and download the real maximum resolution (8K when available), with silent client/format fallbacks so downloads still always complete.",
+  "releaseNotes": "v4.3.2: true-max resolution analyze/download (8K no longer capped at 1080p) + always-download fallback. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
