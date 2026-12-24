@@ -1,13 +1,13 @@
 {
-  "version": "4.5.0",
-  "versionCode": 450,
+  "version": "4.5.1",
+  "versionCode": 451,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.5.0: Video/Playlist toggle right below the paste box - paste a link and analysis starts automatically in the selected mode; Video downloads just that video, Playlist takes the whole playlist/mix, no confusion. Mixes now show the real item count (no more inflated 601 from generated radio), while static playlists stay fully dynamic with every item found. Back and Forward buttons walk through your previous results step by step without re-analyzing; only pasting a link auto-analyzes. Playlist downloads open a live progress box showing each item's percent, resolution or audio quality, speed, time and completion, sequentially. History rows show small thumbnails, and the history download button brings the link back up with analysis only - no download starts until you press Download. First-time installs get a professional guided tour of every button (Next/Skip), never shown again on update. Plus a clearly visible X clear icon, 4320p/8K in every quality dropdown, an Unlimited speed-limit option, and the AUTO-SAVE ACTIVE label removed.",
-  "releaseNotes": "v4.5.0: Video/Playlist toggle with paste auto-analysis, real Mix item count, Back/Forward navigation without re-analysis, live playlist progress box (percent, quality, speed, time), History thumbnails + analyze-only button, first-install guided tour (not on update), visible X clear icon, 8K in every dropdown, Unlimited speed limit. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.5.1: Download problems fixed - playlist MP3/music downloads no longer fail with 'Requested format is not available' (silent player-client retry fallback, audio always downloads), Mix playlists always show the real item count (max 50, never inflated), Cancel means cancel (whole process tree stops, no background retry, no failure notification), a clearly visible white X clear button, and the guide welcome header removed.",
+  "releaseNotes": "v4.5.1: MP3 playlist download fix with silent client-retry fallback, real Mix count, true Cancel (no background try, no notification), visible X button, guide header cleanup. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
