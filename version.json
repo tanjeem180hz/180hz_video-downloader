@@ -1,13 +1,13 @@
 {
-  "version": "4.3.2",
-  "versionCode": 432,
+  "version": "4.4.0",
+  "versionCode": 440,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.3.2: True-max analyze + download \u2014 removed the forced YouTube player-client list that capped 8K videos at 1080p; default clients with JS runtime/EJS now expose and download the real maximum resolution (8K when available), with silent client/format fallbacks so downloads still always complete.",
-  "releaseNotes": "v4.3.2: true-max resolution analyze/download (8K no longer capped at 1080p) + always-download fallback. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.4.0: Paste a link and analysis starts automatically; pick a quality, click Download, and the download starts immediately (no queue bar, no folder/duplicate dialogs in the way). Updates now download automatically in the background with progress on the UPDATE button up to 100%, then a RESTART button appears to restart into the updated version without reinstalling. The app icon is now the logo everywhere. Analyze results appear right below the paste terminal, Fetch Ledger is now History in a fixed scrollable box, the 180Hz title follows the lamp (Lamp Sync), the opening hint simply says Touch, and playlists/mixes are fully dynamic: the real item count is shown and every item is found and queued, with no 200 cap and no missed songs.",
+  "releaseNotes": "v4.4.0: instant paste-to-download flow, automatic in-app updates with RESTART, app-icon logo everywhere, reorganized layout with History box, Lamp Sync title, Touch opening, and fully dynamic playlists/mixes with no 200 cap. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
