@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue?style=for-the-badge" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v4.6.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.6.0" />
+  <img src="https://img.shields.io/badge/Version-v4.6.1-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.6.1" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
@@ -16,16 +16,16 @@
 
 ## 📥 Download
 
-**[⬇️ Download the latest version (v4.6.0)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
+**[⬇️ Download the latest version (v4.6.1)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
 
-> **Latest release: v4.6.0** — Spotify support, exact playlist count, and no image files.
+> **Latest release: v4.6.1** — ffmpeg auto-repair and Facebook story permanent fix.
 
 | Platform | File | Notes |
 |----------|------|-------|
 | Windows (recommended) | `180HzDownloaderSetup.exe` | Installer with Start Menu shortcut |
 | Windows (portable) | `180HzDownloader.exe` | No install needed — just run it |
 | Linux | `180HzDownloader-linux-x64.tar.gz` | Extract and run |
-| Linux (Debian/Ubuntu) | `180hz-downloader_4.6.0_all.deb` | Install with your package manager |
+| Linux (Debian/Ubuntu) | `180hz-downloader_4.6.1_all.deb` | Install with your package manager |
 
 ## 🚀 Installation
 
@@ -40,7 +40,7 @@
 
 ### Linux
 
-1. Download `180hz-downloader_4.6.0_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
+1. Download `180hz-downloader_4.6.1_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
 2. Install the `.deb` with your package manager, or extract the tarball:
 
    ```bash
@@ -78,13 +78,13 @@
 - **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts into the new version.
 - **1-click installer** or a **portable** single-file edition — your choice.
 
-## 🆕 What's New in v4.6.0
+## 🆕 What's New in v4.6.1
 
-- **Spotify support (new feature):** paste a Spotify playlist, album or track link — every track is found (exact count, pagination included, none missed) and downloads as maximum-quality 320 kbps MP3. A green **Spotify** button now sits in the header next to YouTube, Facebook and Instagram.
+- **ffmpeg auto-repair:** automatically detects and repairs broken ffmpeg installations so merging and conversion keep working.
 - **Exact playlist count, real maximum quality:** a playlist downloads exactly as many items as it contains, each at the real maximum quality (true-max video / best-source 320 kbps MP3), and one bad item never stops the rest with an error.
 - **No image files, ever:** a .webp/.jpg thumbnail or a 2–5 second image file can never download again — only the full-duration video or MP3 file stays in your folder.
 - **Playlist ✕ = cancel:** the ✕ on the playlist progress box now cancels the whole playlist download directly — nothing keeps downloading in the background.
-- **Facebook fixed:** story links retry with your own logged-in browser session instead of showing a login-page error, and Facebook videos download as the full video, never a .jpg image.
+- **Facebook story permanent fix:** story links retry with your own logged-in browser session instead of showing a login-page error, and Facebook videos download as the full video, never a .jpg image.
 
 ## ✅ Requirements
 
