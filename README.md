@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.3.2-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.3.2" />
+  <img src="https://img.shields.io/badge/Version-v4.4.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.4.0" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
@@ -22,7 +22,7 @@
 
 ---
 
-## What's new in v4.3.2
+## What's new in v4.4.0
 
 - **True-max resolution analyze + download:** an 8K video no longer shows/downloads as 1080p. The forced YouTube player-client list that capped formats at 1080p is gone; default clients with a JS runtime/EJS expose the real maximum (8K when available), Best always means true max, and silent client/format fallbacks keep downloads completing without errors.
 
@@ -31,10 +31,10 @@
 - **8K download fix + always-download fallback:** 8K AV1/VP9 now merges correctly; if a format fails the app silently retries the next best quality (8K → 4K → 1440p → 1080p → best) instead of showing an error.
 - **Original full-feature frontend restored:** tanjeem's original lamp frontend from v3.5.0 (his own design with the Dec 2026 feature additions) is back on Windows + Linux with every feature panel — single download, playlist/batch, converter, schedule, settings and history — wired to the current backend.
 
-## Linux edition (v4.3.2)
+## Linux edition (v4.4.0)
 
 - **Download:** [180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz)
-- **Debian/Ubuntu (.deb):** [180hz-downloader_4.3.2_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.3.2_all.deb) — `sudo apt install ./180hz-downloader_4.3.2_all.deb`, then run `180hz-downloader`.
+- **Debian/Ubuntu (.deb):** [180hz-downloader_4.4.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.4.0_all.deb) — `sudo apt install ./180hz-downloader_4.4.0_all.deb`, then run `180hz-downloader`.
 - **Install (tarball):** `tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64 && ./install.sh`, then run `180hz-downloader` (UI opens at http://127.0.0.1:4000).
 - **Requirements:** Python 3.9+ and ffmpeg (`sudo apt install ffmpeg`). yt-dlp auto-downloads if missing. Same UI and workflow as Windows; see `README-linux.md` inside the tarball for honest limits (no tray/app window, update check opens the release page).
 
@@ -67,7 +67,7 @@
 | --- | --- | --- |
 | Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
 | Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
-| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.3.2_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.3.2_all.deb) |
+| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.4.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.4.0_all.deb) |
 | Linux x64 | `180HzDownloader-linux-x64.tar.gz` | [Download Linux](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) |
 
 Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
