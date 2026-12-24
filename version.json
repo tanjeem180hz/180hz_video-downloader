@@ -1,13 +1,13 @@
 {
-  "version": "4.2.0",
-  "versionCode": 420,
+  "version": "4.3.0",
+  "versionCode": 430,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.2.0: Full-feature Studio Lamp (light bulb) frontend restored from Git history (v3.6.0 era) — playlist/batch, converter, schedule, settings, history panels back, wired to the current backend on Windows + Linux.",
-  "releaseNotes": "v4.2.0: Studio Lamp full-feature frontend. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.3.0: Original lamp frontend restored from v3.5.0 (tanjeem's own design with all added features) — playlist/batch, converter, schedule, settings, history panels back, wired to the current backend on Windows + Linux.",
+  "releaseNotes": "v4.3.0: Original full-feature frontend. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
