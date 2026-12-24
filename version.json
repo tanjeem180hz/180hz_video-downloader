@@ -1,13 +1,13 @@
 {
-  "version": "4.6.1",
-  "versionCode": 461,
+  "version": "4.6.2",
+  "versionCode": 462,
   "minRequiredVersion": "2.2.0",
-  "releaseDate": "2026-12-24",
+  "releaseDate": "2026-12-25",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.6.1: ffmpeg can never break a download again - the app now validates ffmpeg before use and auto-repairs a broken copy with a clean static build, and the Windows 'ffmpeg.exe - Application Error' popup can never appear. If ffmpeg truly cannot run, downloads still finish with a silent fallback instead of hanging. Facebook story download is permanently fixed: every browser profile is tried for your logged-in session (Firefox session read directly), a built-in story extractor fetches the real HD/SD video when yt-dlp cannot, the fake quality list on failure is gone, and analyze/download always use the same session.",
-  "releaseNotes": "v4.6.1: ffmpeg auto-repair (validated before use, broken copy replaced with static build, no Application Error popup, silent fallback instead of hanging) + Facebook story permanent fix (per-profile logged-in session, Firefox session read, built-in story extractor, no fake quality list). Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.6.2: Cleaner UI - unnecessary hint texts and the error-card clutter are removed. At once now goes up to 10 parallel downloads. Extra .jpg/.webm/.webp files are totally gone: any playlist URL on any platform (YouTube, Facebook, Instagram, Spotify) - single, playlist, batch or schedule - leaves only the final file in your folder, never a thumbnail, intermediate or partial file. Performance optimization: analyze cache (repeat link is instant), parallel probes, no artificial delays, faster Spotify/batch handling - every process step is under 2 seconds except the platform server response and the file transfer itself.",
+  "releaseNotes": "v4.6.2: UI cleanup + At once up to 10 + extra .jpg/.webm/.webp totally gone on any playlist/platform (only the final file stays) + performance optimization (analyze cache, parallel probes, faster batch/Spotify). Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
