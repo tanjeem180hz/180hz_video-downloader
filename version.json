@@ -1,13 +1,13 @@
 {
-  "version": "4.6.0",
-  "versionCode": 460,
+  "version": "4.6.1",
+  "versionCode": 461,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.6.0: Spotify support is here - paste a Spotify playlist, album or track link and every track downloads as maximum-quality 320 kbps MP3 (exact track count, none missed), with a Spotify button in the header. Playlists always download the exact number of items at the real maximum quality with no errors stopping the rest. Image files can never download again - no .webp/.jpg thumbnail or 2-5 second image file, only the full video or MP3. The playlist progress box X button now cancels the whole playlist download directly. Facebook story links and Facebook videos are fixed (login-session retry, full video instead of a .jpg image).",
-  "releaseNotes": "v4.6.0: Spotify playlist/album/track download (exact count, maximum-quality 320 kbps MP3) + Spotify header button, exact playlist count at real maximum quality, .webp/.jpg image files never download (full video/MP3 only), playlist X = direct cancel, Facebook story/video fix. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.6.1: ffmpeg can never break a download again - the app now validates ffmpeg before use and auto-repairs a broken copy with a clean static build, and the Windows 'ffmpeg.exe - Application Error' popup can never appear. If ffmpeg truly cannot run, downloads still finish with a silent fallback instead of hanging. Facebook story download is permanently fixed: every browser profile is tried for your logged-in session (Firefox session read directly), a built-in story extractor fetches the real HD/SD video when yt-dlp cannot, the fake quality list on failure is gone, and analyze/download always use the same session.",
+  "releaseNotes": "v4.6.1: ffmpeg auto-repair (validated before use, broken copy replaced with static build, no Application Error popup, silent fallback instead of hanging) + Facebook story permanent fix (per-profile logged-in session, Firefox session read, built-in story extractor, no fake quality list). Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
