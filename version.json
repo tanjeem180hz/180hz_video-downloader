@@ -1,13 +1,13 @@
 {
-  "version": "4.3.0",
-  "versionCode": 430,
+  "version": "4.3.1",
+  "versionCode": 431,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.3.0: Original lamp frontend restored from v3.5.0 (tanjeem's own design with all added features) — playlist/batch, converter, schedule, settings, history panels back, wired to the current backend on Windows + Linux.",
-  "releaseNotes": "v4.3.0: Original full-feature frontend. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.3.1: 8K download fix — AV1/VP9 8K now merges correctly (mkv), plus an always-download fallback chain (8K to 4K to 1440p to 1080p to best) so a failed format never stops the download.",
+  "releaseNotes": "v4.3.1: 8K fix + always-download fallback. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
