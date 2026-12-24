@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.1.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.1.0" />
+  <img src="https://img.shields.io/badge/Version-v4.2.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.2.0" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
@@ -22,15 +22,14 @@
 
 ---
 
-## What's new in v4.1.0
+## What's new in v4.2.0
 
-- **Classic frontend restored:** the original TurboDownloader 2.0 PEAK/8K interface from September 2026 is back on Windows + Linux, wired to the current backend (analyze, quality/MP3 formats, download progress, Fetch Ledger).
-- **Backend unchanged:** queue, playlist/batch, converter, schedule and extension endpoints remain in the engine; the classic UI focuses on the original single-link workflow.
+- **Studio Lamp frontend restored:** the light-bulb Studio Lamp interface (v3.6.0 era) is back on Windows + Linux with every feature panel — single download, playlist/batch, converter, schedule, settings and history — wired to the current backend.
 
-## Linux edition (v4.1.0)
+## Linux edition (v4.2.0)
 
 - **Download:** [180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz)
-- **Debian/Ubuntu (.deb):** [180hz-downloader_4.1.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.1.0_all.deb) — `sudo apt install ./180hz-downloader_4.1.0_all.deb`, then run `180hz-downloader`.
+- **Debian/Ubuntu (.deb):** [180hz-downloader_4.2.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.2.0_all.deb) — `sudo apt install ./180hz-downloader_4.2.0_all.deb`, then run `180hz-downloader`.
 - **Install (tarball):** `tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64 && ./install.sh`, then run `180hz-downloader` (UI opens at http://127.0.0.1:4000).
 - **Requirements:** Python 3.9+ and ffmpeg (`sudo apt install ffmpeg`). yt-dlp auto-downloads if missing. Same UI and workflow as Windows; see `README-linux.md` inside the tarball for honest limits (no tray/app window, update check opens the release page).
 
@@ -63,7 +62,7 @@
 | --- | --- | --- |
 | Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
 | Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
-| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.1.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.1.0_all.deb) |
+| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.2.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.2.0_all.deb) |
 | Linux x64 | `180HzDownloader-linux-x64.tar.gz` | [Download Linux](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) |
 
 Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
