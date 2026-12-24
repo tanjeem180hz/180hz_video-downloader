@@ -1,13 +1,13 @@
 {
-  "version": "4.0.1",
-  "versionCode": 401,
+  "version": "4.1.0",
+  "versionCode": 410,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.0.1: Linux launch fix \u2014 second launch opens the running app instead of crashing on a busy port, free-port fallback, startup log at ~/.local/share/180hz-downloader/app.log, error dialog on failure, browser-open fallbacks. Windows unchanged except version.",
-  "releaseNotes": "v4.0.1: Linux launch fix (.deb + tarball). Windows Setup/Portable as before.",
+  "changelog": "v4.1.0: Classic TurboDownloader 2.0 PEAK/8K frontend restored from Git history (Sep 2026) on Windows + Linux, wired to the current backend. Backend features unchanged.",
+  "releaseNotes": "v4.1.0: Classic TurboDownloader frontend restored. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
