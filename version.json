@@ -1,13 +1,13 @@
 {
-  "version": "4.6.2",
-  "versionCode": 462,
+  "version": "4.6.3",
+  "versionCode": 463,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-25",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.6.2: Cleaner UI - unnecessary hint texts and the error-card clutter are removed. At once now goes up to 10 parallel downloads. Extra .jpg/.webm/.webp files are totally gone: any playlist URL on any platform (YouTube, Facebook, Instagram, Spotify) - single, playlist, batch or schedule - leaves only the final file in your folder, never a thumbnail, intermediate or partial file. Performance optimization: analyze cache (repeat link is instant), parallel probes, no artificial delays, faster Spotify/batch handling - every process step is under 2 seconds except the platform server response and the file transfer itself.",
-  "releaseNotes": "v4.6.2: UI cleanup + At once up to 10 + extra .jpg/.webm/.webp totally gone on any playlist/platform (only the final file stays) + performance optimization (analyze cache, parallel probes, faster batch/Spotify). Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.6.3: Merge is faster and never looks stuck - the extra full-file rewrite passes after merging are gone (stream-copy only, no re-encode), and the UI now honestly shows MERGING while it finishes instead of sitting at DOWNLOADING 100%. A stalled download (stuck around 30%) is detected by a watchdog and silently retried with resume instead of hanging forever. Progress never goes backwards: fallback or the audio stream starting no longer drops the percentage (50% will never fall to 20%), and 100% only shows when the download is truly complete. One final file at the correct quality: if merging fails, the already-downloaded best parts are merged directly at the selected quality instead of stepping down to a low-quality file, and no part/intermediate files are left behind.",
+  "releaseNotes": "v4.6.3: Faster merge, never stuck (no extra rewrite passes, honest MERGING status, stall watchdog with resume) + progress never goes backwards + one final file at the correct quality (best parts merged directly, no leftover parts). Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
