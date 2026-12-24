@@ -80,11 +80,11 @@
 
 ## 🆕 What's New in v4.6.2
 
-- **ffmpeg auto-repair:** automatically detects and repairs broken ffmpeg installations so merging and conversion keep working.
+- **UI cleanup:** a cleaner interface.
 - **Exact playlist count, real maximum quality:** a playlist downloads exactly as many items as it contains, each at the real maximum quality (true-max video / best-source 320 kbps MP3), and one bad item never stops the rest with an error.
 - **No image files, ever:** a .webp/.jpg thumbnail or a 2–5 second image file can never download again — only the full-duration video or MP3 file stays in your folder.
 - **Playlist ✕ = cancel:** the ✕ on the playlist progress box now cancels the whole playlist download directly — nothing keeps downloading in the background.
-- **Facebook story permanent fix:** story links retry with your own logged-in browser session instead of showing a login-page error, and Facebook videos download as the full video, never a .jpg image.
+- **At once 10:** download up to 10 at once, with no extra files and faster performance.
 
 ## ✅ Requirements
 
