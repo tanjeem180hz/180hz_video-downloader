@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.4.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.4.0" />
+  <img src="https://img.shields.io/badge/Version-v4.5.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.5.0" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
@@ -21,6 +21,16 @@
 </p>
 
 ---
+
+## What's new in v4.5.0
+
+- **Video / Playlist toggle:** right below the paste box. Paste a link and analysis starts automatically in the selected mode — **Video** downloads just that video (list parameter ignored), **Playlist** takes the whole playlist/mix. No more confusion about what will download.
+- **Real Mix count:** YouTube Mixes are endless generated radio, so the count used to inflate (e.g. 601). Mixes now stop at the real queue with duplicates/private/deleted items removed, so the count, list and DOWNLOAD SELECTED number all match the actual items. Static playlists stay fully dynamic — every item found and queued, no cap, no missed songs.
+- **Back / Forward:** walk back through previous results step by step, all the way to the start, and forward again in the same sequence — without re-analyzing. Only pasting a link auto-analyzes.
+- **Live playlist progress box:** pressing playlist download opens a History-style box that updates continuously — each item sequentially with percent, resolution or audio quality, speed, elapsed/ETA time and completion, plus overall progress.
+- **History thumbnails:** small thumbnail on every history row (video icon fallback), and the history download button brings the link back to the top with analysis only — nothing downloads until you press Download yourself.
+- **First-install guided tour:** brand-new installs get a professional step-by-step tour of every button with Next/Back/Skip. It never appears on update.
+- **Polish:** clearly visible ✕ clear icon in the link box, **4320p / 8K** in every quality dropdown, **Unlimited** speed-limit option next to Off, and the AUTO-SAVE ACTIVE label removed.
 
 ## What's new in v4.4.0
 
@@ -31,10 +41,10 @@
 - **8K download fix + always-download fallback:** 8K AV1/VP9 now merges correctly; if a format fails the app silently retries the next best quality (8K → 4K → 1440p → 1080p → best) instead of showing an error.
 - **Original full-feature frontend restored:** tanjeem's original lamp frontend from v3.5.0 (his own design with the Dec 2026 feature additions) is back on Windows + Linux with every feature panel — single download, playlist/batch, converter, schedule, settings and history — wired to the current backend.
 
-## Linux edition (v4.4.0)
+## Linux edition (v4.5.0)
 
 - **Download:** [180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz)
-- **Debian/Ubuntu (.deb):** [180hz-downloader_4.4.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.4.0_all.deb) — `sudo apt install ./180hz-downloader_4.4.0_all.deb`, then run `180hz-downloader`.
+- **Debian/Ubuntu (.deb):** [180hz-downloader_4.5.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.5.0_all.deb) — `sudo apt install ./180hz-downloader_4.5.0_all.deb`, then run `180hz-downloader`.
 - **Install (tarball):** `tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64 && ./install.sh`, then run `180hz-downloader` (UI opens at http://127.0.0.1:4000).
 - **Requirements:** Python 3.9+ and ffmpeg (`sudo apt install ffmpeg`). yt-dlp auto-downloads if missing. Same UI and workflow as Windows; see `README-linux.md` inside the tarball for honest limits (no tray/app window, update check opens the release page).
 
@@ -67,7 +77,7 @@
 | --- | --- | --- |
 | Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
 | Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
-| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.4.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.4.0_all.deb) |
+| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.5.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.5.0_all.deb) |
 | Linux x64 | `180HzDownloader-linux-x64.tar.gz` | [Download Linux](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) |
 
 Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
