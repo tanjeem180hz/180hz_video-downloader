@@ -1,13 +1,13 @@
 {
-  "version": "4.5.1",
-  "versionCode": 451,
+  "version": "4.6.0",
+  "versionCode": 460,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.5.1: Download problems fixed - playlist MP3/music downloads no longer fail with 'Requested format is not available' (silent player-client retry fallback, audio always downloads), Mix playlists always show the real item count (max 50, never inflated), Cancel means cancel (whole process tree stops, no background retry, no failure notification), a clearly visible white X clear button, and the guide welcome header removed.",
-  "releaseNotes": "v4.5.1: MP3 playlist download fix with silent client-retry fallback, real Mix count, true Cancel (no background try, no notification), visible X button, guide header cleanup. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.6.0: Spotify support is here - paste a Spotify playlist, album or track link and every track downloads as maximum-quality 320 kbps MP3 (exact track count, none missed), with a Spotify button in the header. Playlists always download the exact number of items at the real maximum quality with no errors stopping the rest. Image files can never download again - no .webp/.jpg thumbnail or 2-5 second image file, only the full video or MP3. The playlist progress box X button now cancels the whole playlist download directly. Facebook story links and Facebook videos are fixed (login-session retry, full video instead of a .jpg image).",
+  "releaseNotes": "v4.6.0: Spotify playlist/album/track download (exact count, maximum-quality 320 kbps MP3) + Spotify header button, exact playlist count at real maximum quality, .webp/.jpg image files never download (full video/MP3 only), playlist X = direct cancel, Facebook story/video fix. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }

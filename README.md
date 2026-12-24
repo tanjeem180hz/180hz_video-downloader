@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.5.1-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.5.1" />
+  <img src="https://img.shields.io/badge/Version-v4.6.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.6.0" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
@@ -21,6 +21,14 @@
 </p>
 
 ---
+
+## What's new in v4.6.0
+
+- **Spotify support (new feature):** paste a Spotify playlist, album or track link — every track is found (exact count, pagination included, none missed) and downloads as maximum-quality 320 kbps MP3. A green **Spotify** button now sits in the header next to YouTube, Facebook and Instagram.
+- **Exact playlist count, real maximum quality:** a playlist downloads exactly as many items as it contains, each at the real maximum quality (true-max video / best-source 320 kbps MP3), and one bad item never stops the rest with an error.
+- **No image files, ever:** a .webp/.jpg thumbnail or a 2–5 second image file can never download again — only the full-duration video or MP3 file stays in your folder.
+- **Playlist ✕ = cancel:** the ✕ on the playlist progress box now cancels the whole playlist download directly — nothing keeps downloading in the background.
+- **Facebook fixed:** story links retry with your own logged-in browser session instead of showing a login-page error, and Facebook videos download as the full video, never a .jpg image.
 
 ## What's new in v4.5.1
 
@@ -49,10 +57,10 @@
 - **8K download fix + always-download fallback:** 8K AV1/VP9 now merges correctly; if a format fails the app silently retries the next best quality (8K → 4K → 1440p → 1080p → best) instead of showing an error.
 - **Original full-feature frontend restored:** tanjeem's original lamp frontend from v3.5.0 (his own design with the Dec 2026 feature additions) is back on Windows + Linux with every feature panel — single download, playlist/batch, converter, schedule, settings and history — wired to the current backend.
 
-## Linux edition (v4.5.1)
+## Linux edition (v4.6.0)
 
 - **Download:** [180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz)
-- **Debian/Ubuntu (.deb):** [180hz-downloader_4.5.1_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.5.1_all.deb) — `sudo apt install ./180hz-downloader_4.5.1_all.deb`, then run `180hz-downloader`.
+- **Debian/Ubuntu (.deb):** [180hz-downloader_4.6.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.6.0_all.deb) — `sudo apt install ./180hz-downloader_4.6.0_all.deb`, then run `180hz-downloader`.
 - **Install (tarball):** `tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64 && ./install.sh`, then run `180hz-downloader` (UI opens at http://127.0.0.1:4000).
 - **Requirements:** Python 3.9+ and ffmpeg (`sudo apt install ffmpeg`). yt-dlp auto-downloads if missing. Same UI and workflow as Windows; see `README-linux.md` inside the tarball for honest limits (no tray/app window, update check opens the release page).
 
@@ -69,7 +77,7 @@
 - **PEAK / 8K quality:** bit-exact 4K + 8K lossless video where available, with HDR support.
 - **Studio MP3 audio:** 320 kbps MP3 extraction for music.
 - **Purpose presets:** PC best MP4, phone 720p, music MP3, and save-space 480p.
-- **Controlled downloads:** YouTube, Instagram, Facebook and more — paste a link, check it, pick quality, download.
+- **Controlled downloads:** YouTube, Spotify, Instagram, Facebook and more — paste a link, check it, pick quality, download.
 - **Playlist and batch:** download whole playlists or many links at once.
 - **Clip and converter:** trim clips and convert media without leaving the app.
 - **Schedule:** plan downloads for later, with history search to find past downloads.
@@ -85,7 +93,7 @@
 | --- | --- | --- |
 | Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
 | Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
-| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.5.1_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.5.1_all.deb) |
+| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.6.0_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.6.0_all.deb) |
 | Linux x64 | `180HzDownloader-linux-x64.tar.gz` | [Download Linux](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) |
 
 Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
