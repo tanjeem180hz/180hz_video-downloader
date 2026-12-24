@@ -1,13 +1,13 @@
 {
-  "version": "4.4.0",
-  "versionCode": 440,
+  "version": "4.5.0",
+  "versionCode": 450,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-24",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.4.0: Paste a link and analysis starts automatically; pick a quality, click Download, and the download starts immediately (no queue bar, no folder/duplicate dialogs in the way). Updates now download automatically in the background with progress on the UPDATE button up to 100%, then a RESTART button appears to restart into the updated version without reinstalling. The app icon is now the logo everywhere. Analyze results appear right below the paste terminal, Fetch Ledger is now History in a fixed scrollable box, the 180Hz title follows the lamp (Lamp Sync), the opening hint simply says Touch, and playlists/mixes are fully dynamic: the real item count is shown and every item is found and queued, with no 200 cap and no missed songs.",
-  "releaseNotes": "v4.4.0: instant paste-to-download flow, automatic in-app updates with RESTART, app-icon logo everywhere, reorganized layout with History box, Lamp Sync title, Touch opening, and fully dynamic playlists/mixes with no 200 cap. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.5.0: Video/Playlist toggle right below the paste box - paste a link and analysis starts automatically in the selected mode; Video downloads just that video, Playlist takes the whole playlist/mix, no confusion. Mixes now show the real item count (no more inflated 601 from generated radio), while static playlists stay fully dynamic with every item found. Back and Forward buttons walk through your previous results step by step without re-analyzing; only pasting a link auto-analyzes. Playlist downloads open a live progress box showing each item's percent, resolution or audio quality, speed, time and completion, sequentially. History rows show small thumbnails, and the history download button brings the link back up with analysis only - no download starts until you press Download. First-time installs get a professional guided tour of every button (Next/Skip), never shown again on update. Plus a clearly visible X clear icon, 4320p/8K in every quality dropdown, an Unlimited speed-limit option, and the AUTO-SAVE ACTIVE label removed.",
+  "releaseNotes": "v4.5.0: Video/Playlist toggle with paste auto-analysis, real Mix item count, Back/Forward navigation without re-analysis, live playlist progress box (percent, quality, speed, time), History thumbnails + analyze-only button, first-install guided tour (not on update), visible X clear icon, 8K in every dropdown, Unlimited speed limit. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
