@@ -1,13 +1,13 @@
 {
-  "version": "4.6.3",
-  "versionCode": 463,
+  "version": "4.7.0",
+  "versionCode": 470,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-25",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.6.3: Merge is faster and never looks stuck - the extra full-file rewrite passes after merging are gone (stream-copy only, no re-encode), and the UI now honestly shows MERGING while it finishes instead of sitting at DOWNLOADING 100%. A stalled download (stuck around 30%) is detected by a watchdog and silently retried with resume instead of hanging forever. Progress never goes backwards: fallback or the audio stream starting no longer drops the percentage (50% will never fall to 20%), and 100% only shows when the download is truly complete. One final file at the correct quality: if merging fails, the already-downloaded best parts are merged directly at the selected quality instead of stepping down to a low-quality file, and no part/intermediate files are left behind.",
-  "releaseNotes": "v4.6.3: Faster merge, never stuck (no extra rewrite passes, honest MERGING status, stall watchdog with resume) + progress never goes backwards + one final file at the correct quality (best parts merged directly, no leftover parts). Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.7.0: Internal process reliability - the yt-dlp engine (latest nightly) now updates at most once a day and never while a download is running, so the pipeline no longer breaks mid-download; blocked clients silently fall back (mweb/android) and complete instead of failing. Merge is faster (4K/8K single stream-copy pass, no second full-file copy). Video is always the default mode - Playlist only opens when you click it - and pasting a link analyzes both Video and Playlist in the background, so switching is instant. Deep-check fixes: no fake COMPLETED without a file, cancel/pause races, cleanup never touches your other files, auto-update verifies before swapping the exe.",
+  "releaseNotes": "v4.7.0: Process reliability (engine update never mid-download, silent client fallback) + faster merge + default Video with background dual analyze + deep-check fixes. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
