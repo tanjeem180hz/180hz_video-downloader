@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.1/180HzDownloader-android-v1.3.1.apk",
-  "notes": "Terminal 180 UI, optimized + faster. True max 8K, MP3 320K, playlist/Mix 50."
+  "version": "1.3.5",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.5/180HzDownloader-android-v1.3.5.apk",
+  "notes": "Download fix (QuickJS PO-token), download notifications, playlist live count, pull-to-refresh, in-place auto-update."
 }
