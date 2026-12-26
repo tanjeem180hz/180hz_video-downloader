@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v4.6.3-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.6.3" />
+  <img src="https://img.shields.io/badge/Version-v4.7.0-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.0" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
@@ -16,16 +16,16 @@
 
 ## 📥 Download
 
-**[⬇️ Download the latest version (v4.6.3)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
+**[⬇️ Download the latest version (v4.7.0)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
 
-> **Latest release: v4.6.3** — faster merge, progress never back, one final file.
+> **Latest release: v4.7.0** — process reliability, faster merge, default Video dual analyze.
 
 | Platform | Download | Notes |
 |----------|----------|-------|
 | 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
 | 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) | No install needed — just run it |
 | 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) | Extract and run |
-| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.6.3_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.6.3/180hz-downloader_4.6.3_all.deb) | Install with your package manager |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.0_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.0/180hz-downloader_4.7.0_all.deb) | Install with your package manager |
 | 📱 Android (v1.3.5) | [⬇️ 180HzDownloader-android-v1.3.5.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.5/180HzDownloader-android-v1.3.5.apk) | APK — see [Android installation](#-android) below · [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.5) |
 
 ## 🚀 Installation
@@ -41,7 +41,7 @@
 
 ### Linux
 
-1. Download `180hz-downloader_4.6.3_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
+1. Download `180hz-downloader_4.7.0_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
 2. Install the `.deb` with your package manager, or extract the tarball:
 
    ```bash
@@ -98,7 +98,7 @@ The Android app brings the same downloader to your phone with the **Terminal 180
 - **Auto-update:** the app checks for a new Android version and installs it in place.
 - **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
 
-## 🆕 What's New in v4.6.3
+## 🆕 What's New in v4.7.0
 
 - **Merge faster, never stuck:** merge is stream-copy only, never a re-encode.
 - **No more stall:** stuck downloads are caught and silently retried.
