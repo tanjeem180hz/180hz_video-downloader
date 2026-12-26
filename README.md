@@ -5,14 +5,14 @@
 <p align="center"><em>First use then talk about this.</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue?style=for-the-badge" alt="Platform" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
   <img src="https://img.shields.io/badge/Version-v4.6.3-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.6.3" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
 </p>
 
-**180Hz Downloader is a fast, modern media downloader for Windows and Linux.** Paste a link from YouTube, Spotify, Facebook, Instagram and more, pick your quality — up to **8K (4320p) HDR video** or **320 kbps MP3 audio** — and download single videos, whole playlists, albums and tracks with live progress, history, scheduling and automatic updates.
+**180Hz Downloader is a fast, modern media downloader for Windows, Linux and Android.** Paste a link from YouTube, Spotify, Facebook, Instagram and more, pick your quality — up to **8K (4320p) HDR video** or **320 kbps MP3 audio** — and download single videos, whole playlists, albums and tracks with live progress, history, scheduling and automatic updates.
 
 ## 📥 Download
 
@@ -20,12 +20,13 @@
 
 > **Latest release: v4.6.3** — faster merge, progress never back, one final file.
 
-| Platform | File | Notes |
-|----------|------|-------|
-| Windows (recommended) | `180HzDownloaderSetup.exe` | Installer with Start Menu shortcut |
-| Windows (portable) | `180HzDownloader.exe` | No install needed — just run it |
-| Linux | `180HzDownloader-linux-x64.tar.gz` | Extract and run |
-| Linux (Debian/Ubuntu) | `180hz-downloader_4.6.3_all.deb` | Install with your package manager |
+| Platform | Download | Notes |
+|----------|----------|-------|
+| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
+| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) | No install needed — just run it |
+| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) | Extract and run |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.6.3_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.6.3/180hz-downloader_4.6.3_all.deb) | Install with your package manager |
+| 📱 Android (v1.3.1) | [⬇️ 180HzDownloader-android-v1.3.1.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.1/180HzDownloader-android-v1.3.1.apk) | APK — see [Android installation](#-android) below · [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.1) |
 
 ## 🚀 Installation
 
@@ -48,6 +49,13 @@
    ```
 
 3. Make sure the requirements below are installed first.
+
+### 📱 Android
+
+1. Download the APK: [⬇️ 180HzDownloader-android-v1.3.1.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.1/180HzDownloader-android-v1.3.1.apk) (also on the [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.1)).
+2. Open the downloaded file. If Android asks, allow **install from your browser** (Settings → Install unknown apps) — the APK is installed directly, not through the Play Store.
+3. Tap **Install**, then open **180Hz Downloader**. Requires **Android 7.0 or newer**.
+4. Paste a link, tap **[ ANALYZE ]**, pick your quality and download. The app checks for updates automatically and offers the new APK when one is available.
 
 ## 📖 How to Use
 
@@ -78,17 +86,31 @@
 - **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts into the new version.
 - **1-click installer** or a **portable** single-file edition — your choice.
 
+### 📱 Android app (v1.3.1)
+
+The Android app brings the same downloader to your phone with the **Terminal 180** interface — a fast black-green terminal UI with separate Home, Playlist, History, Settings and Guide sections:
+
+- **True maximum quality:** up to 8K (4320p) video where available, silent fallback to the best available quality.
+- **MP3 320K:** maximum-quality MP3 audio extraction.
+- **Playlist + Mix:** whole playlists with exact counts, Mix capped at 50.
+- **True cancel:** cancelling stops the download completely — no background retries.
+- **History:** past downloads with thumbnails, one tap to re-analyze.
+- **Auto-update:** the app checks for a new Android version and installs it in place.
+- **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
+
 ## 🆕 What's New in v4.6.3
 
 - **Merge faster, never stuck:** merge is stream-copy only, never a re-encode.
 - **No more stall:** stuck downloads are caught and silently retried.
 - **Progress never goes backwards:** fallback attempts no longer drop the percentage.
 - **One final file, correct quality:** if merging fails, the best parts are merged directly at the selected quality.
+- **📱 Android v1.3.1 — Terminal 180:** the Android app is here with a black-green terminal UI, optimized + faster, true max 8K, MP3 320K, playlist/Mix 50, cancel, history and auto-update. [Download the APK](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.1/180HzDownloader-android-v1.3.1.apk).
 
 ## ✅ Requirements
 
 - **Windows:** Windows 10/11 (64-bit). FFmpeg and yt-dlp are downloaded automatically on first run.
 - **Linux:** Python 3.9+ with Tkinter, plus FFmpeg — `sudo apt install ffmpeg python3-tk`. yt-dlp auto-downloads if missing.
+- **Android:** Android 7.0 (API 24) or newer. No extra setup — everything needed is inside the APK.
 - **Internet connection** for downloading media and for automatic updates.
 
 ## 🔐 Verify Your Download
