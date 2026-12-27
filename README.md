@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v4.7.4-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.4" />
+  <img src="https://img.shields.io/badge/Version-v4.7.5-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.5" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
@@ -16,16 +16,16 @@
 
 ## 📥 Download
 
-**[⬇️ Download the latest version (v4.7.4)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
+**[⬇️ Download the latest version (v4.7.5)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
 
-> **Latest release: v4.7.4** — realtime progress: updates in real time during downloads, never goes backwards and never freezes.
+> **Latest release: v4.7.5** — merge fix: re-downloading a completed video returns the existing file, progress totals persist across merge retries, and ETA never goes negative.
 
 | Platform | Download | Notes |
 |----------|----------|-------|
 | 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
 | 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) | No install needed — just run it |
 | 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) | Extract and run |
-| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.4_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.4/180hz-downloader_4.7.4_all.deb) | Install with your package manager |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.5_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.4/180hz-downloader_4.7.5_all.deb) | Install with your package manager |
 | 📱 Android (v1.3.6) | [⬇️ 180HzDownloader-android-v1.3.6.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.6/180HzDownloader-android-v1.3.6.apk) | APK — see [Android installation](#-android) below · [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.6) |
 
 ## 🚀 Installation
@@ -41,7 +41,7 @@
 
 ### Linux
 
-1. Download `180hz-downloader_4.7.4_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
+1. Download `180hz-downloader_4.7.5_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [latest release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest).
 2. Install the `.deb` with your package manager, or extract the tarball:
 
    ```bash
@@ -97,6 +97,13 @@ The Android app brings the same downloader to your phone with the **Terminal 180
 - **History:** past downloads with thumbnails, one tap to re-analyze.
 - **Auto-update:** the app checks for a new Android version and installs it in place.
 - **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
+
+## 🆕 What's New in v4.7.5
+
+- **Merge fix:** re-downloading a video whose completed file already exists returns that file instead of fighting over it during merge.
+- **Progress totals:** totals persist across merge retries, so progress no longer resets to a small audio-only total at 98%.
+- **Merge rescue:** manual merge rescue correctly identifies video/audio parts, and ETA never goes negative.
+- Includes the v4.7.4 realtime progress and smooth download fixes.
 
 ## 🆕 What's New in v4.7.4 
 - **Realtime progress:** progress now updates in real time during downloads; the percentage never goes backwards and never freezes.
