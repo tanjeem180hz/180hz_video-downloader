@@ -1,6 +1,6 @@
 {
-  "version": "1.3.6",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.6/180HzDownloader-android-v1.3.6.apk",
-  "notes": "Background download, open button, share auto-analyze, download path, thumbnail interface, fixed quality, faster analyze, notification %, download speed, monotonic %."
+  "version": "1.3.8",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk",
+  "notes": "Explicit DOWNLOAD button, fast analyze, back handling, responsive layout, green animation, playlist polish, audit fixes."
 }
