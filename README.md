@@ -26,7 +26,7 @@
 | 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) | No install needed — just run it |
 | 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) | Extract and run |
 | 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.3_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.3/180hz-downloader_4.7.3_all.deb) | Install with your package manager |
-| 📱 Android (v1.3.5) | [⬇️ 180HzDownloader-android-v1.3.5.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.5/180HzDownloader-android-v1.3.5.apk) | APK — see [Android installation](#-android) below · [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.5) |
+| 📱 Android (v1.3.6) | [⬇️ 180HzDownloader-android-v1.3.6.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.6/180HzDownloader-android-v1.3.6.apk) | APK — see [Android installation](#-android) below · [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.6) |
 
 ## 🚀 Installation
 
@@ -52,7 +52,7 @@
 
 ### 📱 Android
 
-1. Download the APK: [⬇️ 180HzDownloader-android-v1.3.5.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.5/180HzDownloader-android-v1.3.5.apk) (also on the [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.5)).
+1. Download the APK: [⬇️ 180HzDownloader-android-v1.3.6.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.6/180HzDownloader-android-v1.3.6.apk) (also on the [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.6)).
 2. Open the downloaded file. If Android asks, allow **install from your browser** (Settings → Install unknown apps) — the APK is installed directly, not through the Play Store.
 3. Tap **Install**, then open **180Hz Downloader**. Requires **Android 7.0 or newer**.
 4. Paste a link, tap **[ ANALYZE ]**, pick your quality and download. The app checks for updates automatically and offers the new APK when one is available.
@@ -86,7 +86,7 @@
 - **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts into the new version.
 - **1-click installer** or a **portable** single-file edition — your choice.
 
-### 📱 Android app (v1.3.5)
+### 📱 Android app (v1.3.6)
 
 The Android app brings the same downloader to your phone with the **Terminal 180** interface — a fast black-green terminal UI with separate Home, Playlist, History, Settings and Guide sections:
 
@@ -106,7 +106,7 @@ The Android app brings the same downloader to your phone with the **Terminal 180
 - **Honest progress:** DOWNLOADING shows the real aggregate percentage capped at 98%; MERGING and 99% appear only during the actual merge.
 - **No more sticking at 99%:** a 75-second stall watchdog resumes stuck downloads.
 - **Deep-check fixes:** 8 fixes to deep-check preflight.
-- **📱 Android v1.3.5 — Terminal 180:** the Android app is here with a black-green terminal UI, optimized + faster, true max 8K, MP3 320K, playlist/Mix 50, cancel, history and auto-update. [Download the APK](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.5/180HzDownloader-android-v1.3.5.apk).
+- **📱 Android v1.3.6 — Terminal 180:** background download, open button, share auto-analyze, download path, thumbnail interface, fixed quality, faster analyze, notification %, download speed, monotonic %, playlist/Mix 50, cancel, history and auto-update. [Download the APK](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.6/180HzDownloader-android-v1.3.6.apk).
 
 ## ✅ Requirements
 
