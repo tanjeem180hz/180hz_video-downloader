@@ -1,13 +1,13 @@
 {
-  "version": "4.7.1",
-  "versionCode": 471,
+  "version": "4.7.3",
+  "versionCode": 473,
   "minRequiredVersion": "2.2.0",
-  "releaseDate": "2026-12-27",
+  "releaseDate": "2026-12-28",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.1: Honest progress + preflight PREPARING. Clicking Download now completes all preparation first (engine/ffmpeg ready, format and client resolved, output and merge plan decided), then the file downloads uninterrupted at full network speed, and merging runs only after the download fully finishes. Progress shows the real download percentage from the start - MERGING 99% no longer appears early or hides how much has downloaded - and a stalled download is detected and silently resumed instead of sticking. Deep-check fixes: PREPARING can never hang, pause/cancel work during preparation, queue limits hold, duplicate checks are exact.",
-  "releaseNotes": "v4.7.1: Preflight PREPARING (all process before download, merge only after) + honest real download % (no early MERGING 99%) + stall auto-resume. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.7.3: Smooth download restored. Downloads run the proven smooth path again - preparation resolves quickly, the file transfers uninterrupted at full network speed with honest progress, and merging/post-processing runs only after the download fully finishes. Includes the v4.7.2 duplicate-job, real-title and layout fixes.",
+  "releaseNotes": "v4.7.3: Smooth uninterrupted download at full speed, honest progress, merge after complete. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
