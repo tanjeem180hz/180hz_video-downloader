@@ -26,7 +26,7 @@
 | 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180HzDownloader.exe) | No install needed — just run it |
 | 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180HzDownloader-linux-x64.tar.gz) | Extract and run |
 | 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.6_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180hz-downloader_4.7.6_all.deb) | Install with your package manager |
-
+| Android (v1.3.8) | [APK](../../releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk)  | APK |
 
 ## 🚀 Installation
 
