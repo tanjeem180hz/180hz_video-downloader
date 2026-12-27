@@ -1,13 +1,13 @@
 {
-  "version": "4.7.4",
-  "versionCode": 474,
+  "version": "4.7.5",
+  "versionCode": 475,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2026-12-28",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.4: Realtime download progress. Percent now equals actual downloaded bytes over total bytes across video and audio streams, updating every 500ms with speed and ETA derived from real byte movement - no more stale 98% while half the file remains. 99% shows only during merging after download completes.",
-  "releaseNotes": "v4.7.4: Realtime honest progress percent, speed and ETA. Windows Setup/Portable + Linux .deb/tarball.",
+  "changelog": "v4.7.5: Merge fix. Re-downloading a video whose completed file already exists no longer fights that file during merge and ends FAILED - the existing final file is returned. Stream totals persist across merge retries so progress never resets to a small audio-only total, manual merge rescue correctly identifies video/audio parts, and negative ETA values are guarded. Smooth download system unchanged.",
+  "releaseNotes": "v4.7.5: Merge rescue and existing-file fix, honest aggregate totals. Windows Setup/Portable + Linux .deb/tarball.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
