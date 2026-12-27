@@ -18,7 +18,7 @@
 
 **[⬇️ Download the latest version (v4.7.4)](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest)**
 
-> **Latest release: v4.7.4** — smooth download fix, screenshot mismatch and failed download fixes.
+> **Latest release: v4.7.4** — realtime progress: updates in real time during downloads, never goes backwards and never freezes.
 
 | Platform | Download | Notes |
 |----------|----------|-------|
