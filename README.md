@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v4.7.6-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.6" />
+  <img src="https://img.shields.io/badge/Version-v4.7.7-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.7" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
@@ -16,23 +16,23 @@
 
 ## 📥 Download
 
-**[⬇️ Download desktop v4.7.6](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.6)**
+**[⬇️ Download desktop v4.7.7](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.7)**
 
-> **Desktop release: v4.7.6** — download process restored (v4.5.1 era): the smooth analyze-free download pipeline is back — no preflight probe, no stall watchdog, no merge rescue; progress is shown exactly as yt-dlp reports it. Includes the v4.7.5 merge fix.
+> **Desktop release: v4.7.7** — CLEAR buttons for REMAINING and FAILED/SKIPPED panels, panels moved above History, and Spotify search retry with alternate queries.
 
 | Platform | Download | Notes |
 |----------|----------|-------|
-| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
-| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180HzDownloader.exe) | No install needed — just run it |
-| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180HzDownloader-linux-x64.tar.gz) | Extract and run |
-| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.6_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.6/180hz-downloader_4.7.6_all.deb) | Install with your package manager |
+| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.7/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
+| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.7/180HzDownloader.exe) | No install needed — just run it |
+| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.7/180HzDownloader-linux-x64.tar.gz) | Extract and run |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.7_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.7/180hz-downloader_4.7.7_all.deb) | Install with your package manager |
 | Android (v1.3.8) | [APK](../../releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk)  | APK |
 
 ## 🚀 Installation
 
 ### Windows
 
-1. Download `180HzDownloaderSetup.exe` from the [v4.7.6 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.6).
+1. Download `180HzDownloaderSetup.exe` from the [v4.7.7 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.7).
 2. Run the installer and follow the setup steps.
 3. If Windows SmartScreen appears, click **More info → Run anyway** (the app is not code-signed yet).
 4. Launch **180Hz Downloader** from the Start Menu. FFmpeg and yt-dlp are downloaded automatically on first run — just wait for setup to finish.
@@ -41,7 +41,7 @@
 
 ### Linux
 
-1. Download `180hz-downloader_4.7.6_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [v4.7.6 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.6).
+1. Download `180hz-downloader_4.7.7_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [v4.7.7 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.7).
 2. Install the `.deb` with your package manager, or extract the tarball:
 
    ```bash
@@ -100,6 +100,12 @@ The Android app brings the same downloader to your phone with the **Terminal 180
 - **Auto-update:** the app checks for a new Android version and installs it in place.
 - **What's new in Android v1.3.8:** explicit DOWNLOAD button on every quality row, fast analyze, back handling, responsive layout, green terminal animation / ripple, playlist rules and polish, audit fixes. **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
 
+## 🆕 What's New in v4.7.7
+
+- **CLEAR buttons** for REMAINING and FAILED/SKIPPED panels.
+- **Panels moved above History** for quicker access.
+- **Spotify search retry** with alternate queries.
+
 ## 🆕 What's New in v4.7.6
 
 - **Download process restored (v4.5.1 era):** the smooth analyze-free download pipeline is back — no preflight probe, no stall watchdog, no merge rescue; progress is shown exactly as yt-dlp reports it.
@@ -143,7 +149,7 @@ On Linux:
 sha256sum 180HzDownloader-linux-x64.tar.gz
 ```
 
-The result should match the checksum shown on the [v4.7.6 release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.6).
+The result should match the checksum shown on the [v4.7.7 release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.7).
 
 ## 🛟 Support
 
