@@ -1,13 +1,13 @@
 {
-  "version": "4.7.6",
-  "versionCode": 476,
+  "version": "4.7.7",
+  "versionCode": 477,
   "minRequiredVersion": "2.2.0",
-  "releaseDate": "2026-12-28",
+  "releaseDate": "2027-01-01",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.6: Download process restored to the smooth v4.5.1-era pipeline - no preflight/probe/PREPARING, download starts directly, fragments 8, original client fallback, no dedupe, At once max 4. UI/analyze unchanged.",
-  "releaseNotes": "v4.7.6: Download process restored to the smooth v4.5.1-era pipeline - no preflight/probe/PREPARING, download starts directly, fragments 8, original client fallback, no dedupe, At once max 4. UI/analyze unchanged.",
+  "changelog": "v4.7.7: CLEAR buttons on REMAINING and FAILED/SKIPPED panels (queued-only cancel, no file deletion), queue panels now sit above History, Spotify tracks retry alternate search queries instead of failing.",
+  "releaseNotes": "v4.7.7: CLEAR buttons on REMAINING and FAILED/SKIPPED panels (queued-only cancel, no file deletion), queue panels now sit above History, Spotify tracks retry alternate search queries instead of failing.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
