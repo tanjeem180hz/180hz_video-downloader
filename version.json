@@ -1,13 +1,13 @@
 {
-  "version": "4.7.8",
-  "versionCode": 478,
+  "version": "4.7.9",
+  "versionCode": 479,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-01",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.8: video FAILED deep-fix - finished file always COMPLETED (file-truth), single downloading interface, watchdog no longer kills extraction/merge, long-title/path safe, same-tier mkv merge fallback, subtitle embed gated, realtime status.",
-  "releaseNotes": "v4.7.8: video FAILED deep-fix - finished file always COMPLETED (file-truth), single downloading interface, watchdog no longer kills extraction/merge, long-title/path safe, same-tier mkv merge fallback, subtitle embed gated, realtime status.",
+  "changelog": "v4.7.9: upper duplicate card removed - lower card is the only downloading interface with realtime status/%/pause/cancel/saved options; completed file never sends Download failed notification (notification from final file-truth status).",
+  "releaseNotes": "v4.7.9: upper duplicate card removed - lower card is the only downloading interface with realtime status/%/pause/cancel/saved options; completed file never sends Download failed notification (notification from final file-truth status).",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
