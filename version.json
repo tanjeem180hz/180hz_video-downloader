@@ -1,13 +1,13 @@
 {
-  "version": "4.7.12",
-  "versionCode": 482,
+  "version": "4.7.13",
+  "versionCode": 483,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-02",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.12: YouTube PO-token fix - client chain is PO-token-free only (web_safari, tv, default), android_vr/web_embedded/mweb SABR clients removed, warnings never show as download errors; Best/4K/8K formats download without a PO token.",
-  "releaseNotes": "v4.7.12: YouTube PO-token fix - client chain is PO-token-free only (web_safari, tv, default), android_vr/web_embedded/mweb SABR clients removed, warnings never show as download errors; Best/4K/8K formats download without a PO token.",
+  "changelog": "v4.7.13: Video is MP4 only - every quality downloads as .mp4 (WEBM/MKV options removed), and the MP4 merge/conversion ladder (copy, AAC, even-dimension transcode, video-only) means an MP4 download does not fail on codec combinations.",
+  "releaseNotes": "v4.7.13: Video is MP4 only - every quality downloads as .mp4 (WEBM/MKV options removed), and the MP4 merge/conversion ladder (copy, AAC, even-dimension transcode, video-only) means an MP4 download does not fail on codec combinations.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
