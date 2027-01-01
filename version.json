@@ -1,13 +1,13 @@
 {
-  "version": "4.7.7",
-  "versionCode": 477,
+  "version": "4.7.8",
+  "versionCode": 478,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-01",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.7: CLEAR buttons on REMAINING and FAILED/SKIPPED panels (queued-only cancel, no file deletion), queue panels now sit above History, Spotify tracks retry alternate search queries instead of failing.",
-  "releaseNotes": "v4.7.7: CLEAR buttons on REMAINING and FAILED/SKIPPED panels (queued-only cancel, no file deletion), queue panels now sit above History, Spotify tracks retry alternate search queries instead of failing.",
+  "changelog": "v4.7.8: video FAILED deep-fix - finished file always COMPLETED (file-truth), single downloading interface, watchdog no longer kills extraction/merge, long-title/path safe, same-tier mkv merge fallback, subtitle embed gated, realtime status.",
+  "releaseNotes": "v4.7.8: video FAILED deep-fix - finished file always COMPLETED (file-truth), single downloading interface, watchdog no longer kills extraction/merge, long-title/path safe, same-tier mkv merge fallback, subtitle embed gated, realtime status.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
