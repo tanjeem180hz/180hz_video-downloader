@@ -1,13 +1,13 @@
 {
-  "version": "4.7.10",
-  "versionCode": 480,
+  "version": "4.7.11",
+  "versionCode": 481,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-02",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.10: finalizing never loops - merge/postprocess failure rescues to one final file (max 3 attempts, no redownload ladder, no duplicate quality files, FAILED only when no valid file); settings defaults Best / At once 10 / Unlimited, At once up to 20 and honored in playlists, user edits persist and auto-save.",
-  "releaseNotes": "v4.7.10: finalizing never loops - merge/postprocess failure rescues to one final file (max 3 attempts, no redownload ladder, no duplicate quality files, FAILED only when no valid file); settings defaults Best / At once 10 / Unlimited, At once up to 20 and honored in playlists, user edits persist and auto-save.",
+  "changelog": "v4.7.11: Best/WEBM downloads never falsely fail - finished file in folder is adopted as COMPLETED (any-age title scan with height/clip guards), Best/4K/8K always merge to mkv, and the real error cause now shows on the failure card instead of a bare Download Failed.",
+  "releaseNotes": "v4.7.11: Best/WEBM downloads never falsely fail - finished file in folder is adopted as COMPLETED (any-age title scan with height/clip guards), Best/4K/8K always merge to mkv, and the real error cause now shows on the failure card instead of a bare Download Failed.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
