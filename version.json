@@ -1,13 +1,13 @@
 {
-  "version": "4.7.15",
-  "versionCode": 485,
+  "version": "4.7.16",
+  "versionCode": 486,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-02",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.15: No Download Failed NOTICE card or toast anymore - a failed download shows only in the FAILED/SKIPPED panel, now with the real reason (stdout/stderr ERROR lines are captured and flushed, so generic 'Process exited with code 1' is replaced by the actual cause whenever yt-dlp prints one). New Reset settings button restores all defaults (Best, At once 10, Unlimited, Notify OFF) and persists them. Finalizing is much faster: thumbnail/metadata embed is OFF by default (each embed rewrote the whole file; toggles still opt in), no faststart second rewrite, stream-copy merge only, probe results cached.",
-  "releaseNotes": "v4.7.15: No Download Failed NOTICE card or toast anymore - a failed download shows only in the FAILED/SKIPPED panel, now with the real reason (stdout/stderr ERROR lines are captured and flushed, so generic 'Process exited with code 1' is replaced by the actual cause whenever yt-dlp prints one). New Reset settings button restores all defaults (Best, At once 10, Unlimited, Notify OFF) and persists them. Finalizing is much faster: thumbnail/metadata embed is OFF by default (each embed rewrote the whole file; toggles still opt in), no faststart second rewrite, stream-copy merge only, probe results cached.",
+  "changelog": "v4.7.16: Finalizing under 2 seconds for normal downloads - merge goes straight to the final MP4 in one stream-copy pass (no second pass, no faststart, embed OFF by default), no ffprobe/ffmpeg probe spawns in the finalizing path, sidecar cleanup and history write run in the background after COMPLETED shows, and MP3 extraction uses a fast LAME preset at the same 320K. Measured finalizing: YouTube Best 249MB 0.9s, Facebook 0.3s, Instagram 0.2s, playlist MP4 0.1s / MP3 0.3s. Very large files remain disk-bound: merge must read the parts and write the final once.",
+  "releaseNotes": "v4.7.16: Finalizing under 2 seconds for normal downloads - merge goes straight to the final MP4 in one stream-copy pass (no second pass, no faststart, embed OFF by default), no ffprobe/ffmpeg probe spawns in the finalizing path, sidecar cleanup and history write run in the background after COMPLETED shows, and MP3 extraction uses a fast LAME preset at the same 320K. Measured finalizing: YouTube Best 249MB 0.9s, Facebook 0.3s, Instagram 0.2s, playlist MP4 0.1s / MP3 0.3s. Very large files remain disk-bound: merge must read the parts and write the final once.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
