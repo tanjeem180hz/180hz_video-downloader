@@ -1,13 +1,13 @@
 {
-  "version": "4.7.13",
-  "versionCode": 483,
+  "version": "4.7.14",
+  "versionCode": 484,
   "minRequiredVersion": "2.2.0",
   "releaseDate": "2027-01-02",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.13: Video is MP4 only - every quality downloads as .mp4 (WEBM/MKV options removed), and the MP4 merge/conversion ladder (copy, AAC, even-dimension transcode, video-only) means an MP4 download does not fail on codec combinations.",
-  "releaseNotes": "v4.7.13: Video is MP4 only - every quality downloads as .mp4 (WEBM/MKV options removed), and the MP4 merge/conversion ladder (copy, AAC, even-dimension transcode, video-only) means an MP4 download does not fail on codec combinations.",
+  "changelog": "v4.7.14: Requested format is not available fixed permanently - analyze and download use the same implicit-default YouTube client (no visitor-cookie session, no explicit player_client), and an exact format pick automatically falls back to the same-height MP4 selector, then Best MP4, so a format id mismatch never fails the download while any format exists. Failed downloads no longer show the help/notify card below, and Notify is OFF by default (enable it in Settings if wanted).",
+  "releaseNotes": "v4.7.14: Requested format is not available fixed permanently - analyze and download use the same implicit-default YouTube client (no visitor-cookie session, no explicit player_client), and an exact format pick automatically falls back to the same-height MP4 selector, then Best MP4, so a format id mismatch never fails the download while any format exists. Failed downloads no longer show the help/notify card below, and Notify is OFF by default (enable it in Settings if wanted).",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
