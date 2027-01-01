@@ -1,13 +1,13 @@
 {
-  "version": "4.7.9",
-  "versionCode": 479,
+  "version": "4.7.10",
+  "versionCode": 480,
   "minRequiredVersion": "2.2.0",
-  "releaseDate": "2027-01-01",
+  "releaseDate": "2027-01-02",
   "appName": "180Hz Downloader",
   "downloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe",
   "githubUrl": "https://github.com/tanjeem180hz/180hz_video-downloader",
-  "changelog": "v4.7.9: upper duplicate card removed - lower card is the only downloading interface with realtime status/%/pause/cancel/saved options; completed file never sends Download failed notification (notification from final file-truth status).",
-  "releaseNotes": "v4.7.9: upper duplicate card removed - lower card is the only downloading interface with realtime status/%/pause/cancel/saved options; completed file never sends Download failed notification (notification from final file-truth status).",
+  "changelog": "v4.7.10: finalizing never loops - merge/postprocess failure rescues to one final file (max 3 attempts, no redownload ladder, no duplicate quality files, FAILED only when no valid file); settings defaults Best / At once 10 / Unlimited, At once up to 20 and honored in playlists, user edits persist and auto-save.",
+  "releaseNotes": "v4.7.10: finalizing never loops - merge/postprocess failure rescues to one final file (max 3 attempts, no redownload ladder, no duplicate quality files, FAILED only when no valid file); settings defaults Best / At once 10 / Unlimited, At once up to 20 and honored in playlists, user edits persist and auto-save.",
   "setupUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe",
   "linuxDownloadUrl": "https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz"
 }
