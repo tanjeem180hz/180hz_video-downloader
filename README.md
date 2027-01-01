@@ -1,202 +1,177 @@
 <p align="center"><img src="assets/logo.svg" alt="180Hz Video Downloader logo" width="128" height="128"/></p>
 
-# 180Hz Downloader
+# 🎬 180Hz Downloader
 
 <p align="center"><em>First use then talk about this.</em></p>
 
-<p align="center">The next-generation, resolution-agnostic lossless media download app with a futuristic dark-studio interface (PEAK/8K), custom folder selection, and live GitHub auto-updates.</p>
-
 <p align="center">
-  <a href="https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe"><strong>Download Setup (180HzDownloaderSetup.exe)</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe"><strong>Download Portable (180HzDownloader.exe)</strong></a>
-</p>
-
-<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
   <img src="https://img.shields.io/badge/Version-v4.7.9-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.9" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
-  <img src="https://img.shields.io/badge/OS-Windows_10_%7C_11-0078d7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
 </p>
 
----
+**180Hz Downloader is a fast, modern media downloader for Windows, Linux and Android.** Paste a link from YouTube, Spotify, Facebook, Instagram and more, pick your quality — up to **8K (4320p) HDR video** or **320 kbps MP3 audio** — and download single videos, whole playlists, albums and tracks with live progress, history, scheduling and automatic updates.
 
-## What's new in v4.7.9
+## 📥 Download
 
-- **One interface only:** the upper duplicate card is removed entirely -- the lower card shows realtime downloading status/%, pause/cancel and saved options.
-- **No false failure notification:** a completed file never sends a "Download failed" notification; notifications follow the final file-truth status.
+**[⬇️ Download desktop v4.7.9](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.9)**
 
-## What's new in v4.7.8
+> **Desktop release: v4.7.9** — One interface only: the upper duplicate card is removed entirely, the lower card is the only downloading interface with realtime status; no false failure notification for a completed file; deep status/file-truth fixes and 8K clip without re-encode.
 
-- **Video FAILED deep-fix:** a finished file on disk is always COMPLETED, never FAILED (file-truth completion, realtime status).
-- **One downloading interface:** no duplicate card after analyze.
-- Watchdog no longer kills slow extraction/merge; long titles/paths are safe; same-tier mkv merge fallback instead of dropping quality; subtitle embed gated on big files.
+| Platform | Download | Notes |
+|----------|----------|-------|
+| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.9/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
+| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.9/180HzDownloader.exe) | No install needed — just run it |
+| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.9/180HzDownloader-linux-x64.tar.gz) | Extract and run |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.9_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.9/180hz-downloader_4.7.9_all.deb) | Install with your package manager |
+| Android (v1.3.8) | [APK](../../releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk)  | APK |
 
-## What's new in v4.7.7
+## 🚀 Installation
 
-- **CLEAR buttons:** REMAINING panel clear cancels only queued (not-yet-started) jobs -- active downloads untouched; FAILED/SKIPPED clear removes those entries only, no files deleted.
-- **Panels above History:** REMAINING / FAILED-SKIPPED / COMPLETE panels now sit at the end, directly above the History section.
-- **Spotify retry:** if a track's search query fails, alternate queries (title only, +audio, cleaned punctuation) are retried instead of marking the track FAILED.
+### Windows
 
-## What's new in v4.7.6
+1. Download `180HzDownloaderSetup.exe` from the [v4.7.9 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.9).
+2. Run the installer and follow the setup steps.
+3. If Windows SmartScreen appears, click **More info → Run anyway** (the app is not code-signed yet).
+4. Launch **180Hz Downloader** from the Start Menu. FFmpeg and yt-dlp are downloaded automatically on first run — just wait for setup to finish.
 
-- **Download process restored (v4.5.1 era):** the smooth analyze-free download pipeline from before the optimization rounds is back -- no preflight/probe/PREPARING stage, download starts directly, concurrent fragments 8 / buffer 1M, original client fallback chain, no same-video dedupe, At once max 4. UI/analyze/features unchanged.
+**Portable option:** download `180HzDownloader.exe` instead and double-click it. No installation needed.
 
-## What's new in v4.7.5
+### Linux
 
-- **Merge fixed:** re-downloading a video whose completed file already exists returns that file instead of merge fighting it and ending FAILED.
-- Progress totals persist across merge retries — no more reset to a small audio-only total at 98%.
-- Manual merge rescue correctly identifies video/audio parts; ETA never shows negative values.
-- Smooth download system unchanged.
+1. Download `180hz-downloader_4.7.9_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [v4.7.9 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.9).
+2. Install the `.deb` with your package manager, or extract the tarball:
 
-## What's new in v4.7.4
+   ```bash
+   tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64
+   ```
 
-- **Realtime progress:** percent equals actual downloaded/total bytes (video + audio), refreshed every 500ms.
-- Speed and ETA come from real byte movement, so they always match the numbers on screen.
-- No more stale 98% at half-download; 99% appears only during merging, after download completes.
+3. Make sure the requirements below are installed first.
 
-## What's new in v4.7.3
+### 📱 Android
 
-- **Smooth download restored:** the proven smooth download path is back — quick preparation, then uninterrupted transfer at full network speed.
-- **Honest progress:** real download percentage from start to finish; merging only after the download fully completes.
-- Includes the v4.7.2 duplicate-job, real-title and layout fixes.
+1. Download the APK: [⬇️ 180HzDownloader-android-v1.3.8.apk](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk) (also on the [Android release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/android-v1.3.8)).
+2. Open the downloaded file. If Android asks, allow **install from your browser** (Settings → Install unknown apps) — the APK is installed directly, not through the Play Store.
+3. Tap **Install**, then open **180Hz Downloader**. Requires **Android 7.0 or newer**.
+4. Paste a link, tap **[ ANALYZE ]**, pick your quality and download. The app checks for updates automatically and offers the new APK when one is available.
 
-## What's new in v4.7.2
+## 📖 How to Use
 
-- **No more duplicate-job FAILED:** submitting the same video twice returns the running job instead of two jobs fighting over one file.
-- **Real job card:** title, thumbnail and author show correctly (no URL as title), with the real analyzed quality list and sizes.
-- **Layout fixed:** duplicate analyze card and stretched thumbnail gone; clip row only for real clips.
-- **Safer preflight:** the probe-chosen client leads, but the default-client fallback stays if it gets blocked.
+1. **Copy a link** — a video, playlist, album or track from YouTube, Facebook, Instagram, Spotify or another supported site.
+2. **Paste the link** into the box at the top of the app (or press **Ctrl+V** anywhere in the window, or drag and drop the link). Analysis starts automatically.
+3. **Choose Video or Playlist** with the toggle below the paste box. For playlists, check the exact item count shown before downloading.
+4. **Pick your quality** — a purpose preset (PC best MP4, phone 720p, music MP3, save-space 480p) or an exact quality up to 8K (4320p) HDR video / 320 kbps MP3 audio.
+5. **Choose a folder** (optional) — downloads go to your chosen folder, or the default download folder.
+6. **Click Download** (or press **Enter**) and watch the live progress box with speed and time left. Press **✕** on the progress box at any time to cancel the whole download.
+7. **Find your file** in the download folder when it finishes. Past downloads are listed in **History**, where you can search and re-open them.
 
-## What's new in v4.7.1
+> **Tip:** If a site asks you to sign in (for example a Facebook story), log in in your own browser first — the app can retry using your logged-in session.
 
-- **PREPARING first, then pure download:** clicking Download completes all preparation first (engine/ffmpeg ready, format + client resolved, merge plan decided), then the file downloads uninterrupted at full network speed, and merging runs only after the download fully finishes.
-- **Honest progress:** the real download percentage shows from the start — MERGING 99% no longer appears early or hides how much has downloaded.
-- **No more sticking:** a stalled download is detected and silently resumed instead of hanging part-way.
-- **Deep-check fixes:** PREPARING can never hang, pause/cancel work during preparation, queue limits hold, duplicate checks are exact.
-
-## What's new in v4.7.0
-
-- **Process reliability:** yt-dlp engine (latest nightly) updates at most once a day, never during a download; blocked clients silently fall back and complete.
-- **Faster merge:** 4K/8K single stream-copy pass, no second full-file copy.
-- **Default Video:** Playlist opens only when you click it; pasting a link analyzes both in the background for instant switching.
-- **Deep-check fixes:** no fake COMPLETED without a file, cancel/pause races, cleanup safety, verified auto-update.
-
-## What's new in v4.6.3
-
-- **Merge faster, never stuck:** the extra full-file rewrite passes after merging are gone — merge is stream-copy only, never a re-encode. The UI now honestly shows **MERGING** while it finishes instead of sitting at "DOWNLOADING 100%".
-- **No more stall:** a download stuck around 30% (dead/throttled fragment) is caught by a watchdog and silently retried with resume, instead of hanging forever.
-- **Progress never goes backwards:** fallback attempts and the audio stream starting no longer drop the percentage — 50% will never fall back to 20%. 100% only shows when the download is truly complete.
-- **One final file, correct quality:** if merging fails, the already-downloaded best parts are merged directly at the selected quality instead of stepping down to a low-quality file — and no part/intermediate files are left in your folder.
-
-## What's new in v4.6.2
-
-- **Cleaner UI:** unnecessary hint texts removed (clip/playlist/panel/settings hints), and the error card no longer shows error codes or long cause text — just Retry and Help.
-- **At once up to 10:** Settings parallel downloads now go from 1 to 10, error-free.
-- **Extra files totally gone:** any playlist URL on any platform (YouTube, Facebook, Instagram, Spotify) — single, playlist, batch or schedule — leaves **only the final file** in your folder. No extra .jpg/.webm/.webp, thumbnail, intermediate or partial files, ever.
-- **Faster everywhere:** analyze cache (repeat link is instant), parallel YouTube/Facebook probes, no artificial delays, faster Spotify playlist and batch handling. Every process step is under 2 seconds except the platform server response and the file transfer itself.
-
-## What's new in v4.6.1
-
-- **ffmpeg auto-repair, no popup ever:** a broken ffmpeg copy used to show a Windows "ffmpeg.exe - Application Error (0xc0000142)" popup and leave downloads (e.g. Spotify MP3) hanging. The app now validates ffmpeg before use, silently replaces a broken copy with a clean static build, and suppresses Windows loader error dialogs — the popup can never appear. If ffmpeg truly cannot run, the download still finishes via silent fallback instead of hanging.
-- **Facebook story download permanently fixed:** every browser profile (Chrome/Edge/Brave/Vivaldi/Opera/Firefox) is tried for your own logged-in session, the Firefox session is read directly, and a built-in story extractor fetches the real HD/SD video when yt-dlp cannot. The fake quality list shown on failure is gone, and analyze/download always use the same session. Private stories only download for accounts that can view them.
-
-## What's new in v4.6.0
-
-- **Spotify support (new feature):** paste a Spotify playlist, album or track link — every track is found (exact count, pagination included, none missed) and downloads as maximum-quality 320 kbps MP3. A green **Spotify** button now sits in the header next to YouTube, Facebook and Instagram.
-- **Exact playlist count, real maximum quality:** a playlist downloads exactly as many items as it contains, each at the real maximum quality (true-max video / best-source 320 kbps MP3), and one bad item never stops the rest with an error.
-- **No image files, ever:** a .webp/.jpg thumbnail or a 2–5 second image file can never download again — only the full-duration video or MP3 file stays in your folder.
-- **Playlist ✕ = cancel:** the ✕ on the playlist progress box now cancels the whole playlist download directly — nothing keeps downloading in the background.
-- **Facebook fixed:** story links retry with your own logged-in browser session instead of showing a login-page error, and Facebook videos download as the full video, never a .jpg image.
-
-## What's new in v4.5.1
-
-- **Playlist MP3 download fixed:** music-quality (320/192 kbps MP3) playlist downloads no longer fail item after item with "Requested format is not available". When YouTube returns no formats for a video, the app silently retries other player clients, so audio always downloads — single downloads too.
-- **Real Mix count everywhere:** some Mix links do not start with `RD`, so the count could still inflate (e.g. 536). Mixes are now recognised by title as well and trimmed to the actual queue (max 50) in analyze and in the download queue. Static playlists stay uncapped.
-- **Cancel means cancel:** cancelling stops the whole process tree (yt-dlp + ffmpeg) immediately — no background retry, no "Download failed" notification afterwards. Playlist item cancel keeps the rest going; Cancel All stops everything.
-- **Visible ✕ button:** the clear button in the link box is now a clear white ✕ in every theme.
-- **Guide cleanup:** the welcome header is removed from the first-install guided tour.
-
-## What's new in v4.5.0
-
-- **Video / Playlist toggle:** right below the paste box. Paste a link and analysis starts automatically in the selected mode — **Video** downloads just that video (list parameter ignored), **Playlist** takes the whole playlist/mix. No more confusion about what will download.
-- **Real Mix count:** YouTube Mixes are endless generated radio, so the count used to inflate (e.g. 601). Mixes now stop at the real queue with duplicates/private/deleted items removed, so the count, list and DOWNLOAD SELECTED number all match the actual items. Static playlists stay fully dynamic — every item found and queued, no cap, no missed songs.
-- **Back / Forward:** walk back through previous results step by step, all the way to the start, and forward again in the same sequence — without re-analyzing. Only pasting a link auto-analyzes.
-- **Live playlist progress box:** pressing playlist download opens a History-style box that updates continuously — each item sequentially with percent, resolution or audio quality, speed, elapsed/ETA time and completion, plus overall progress.
-- **History thumbnails:** small thumbnail on every history row (video icon fallback), and the history download button brings the link back to the top with analysis only — nothing downloads until you press Download yourself.
-- **First-install guided tour:** brand-new installs get a professional step-by-step tour of every button with Next/Back/Skip. It never appears on update.
-- **Polish:** clearly visible ✕ clear icon in the link box, **4320p / 8K** in every quality dropdown, **Unlimited** speed-limit option next to Off, and the AUTO-SAVE ACTIVE label removed.
-
-## What's new in v4.4.0
-
-- **True-max resolution analyze + download:** an 8K video no longer shows/downloads as 1080p. The forced YouTube player-client list that capped formats at 1080p is gone; default clients with a JS runtime/EJS expose the real maximum (8K when available), Best always means true max, and silent client/format fallbacks keep downloads completing without errors.
-
-## What's new in v4.3.1
-
-- **8K download fix + always-download fallback:** 8K AV1/VP9 now merges correctly; if a format fails the app silently retries the next best quality (8K → 4K → 1440p → 1080p → best) instead of showing an error.
-- **Original full-feature frontend restored:** tanjeem's original lamp frontend from v3.5.0 (his own design with the Dec 2026 feature additions) is back on Windows + Linux with every feature panel — single download, playlist/batch, converter, schedule, settings and history — wired to the current backend.
-
-## Linux edition (v4.7.9)
-
-- **Download:** [180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz)
-- **Debian/Ubuntu (.deb):** [180hz-downloader_4.7.9_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.7.9_all.deb) — `sudo apt install ./180hz-downloader_4.7.9_all.deb`, then run `180hz-downloader`.
-- **Install (tarball):** `tar -xzf 180HzDownloader-linux-x64.tar.gz && cd 180HzDownloader-linux-x64 && ./install.sh`, then run `180hz-downloader` (UI opens at http://127.0.0.1:4000).
-- **Requirements:** Python 3.9+ and ffmpeg (`sudo apt install ffmpeg`). yt-dlp auto-downloads if missing. Same UI and workflow as Windows; see `README-linux.md` inside the tarball for honest limits (no tray/app window, update check opens the release page).
-
-## What's new in v3.8.0
-
-- **New 180Hz logo everywhere:** dark rounded square, amber download arrow and tray, white **180** with amber **Hz** — in the titlebar, sidebar, tray icon, app/installer icons and shortcuts, browser extension and this README.
-- **Clearer, calmer design:** better type scale and spacing, consistent buttons/cards/inputs, visible focus and hover states, polished clipboard banner, empty/loading/error states and a layout that fits small app windows. Plain English + Bangla wording throughout.
-- **Faster to use:** press **Ctrl+V anywhere** to paste a link, **Enter** to check/download, **drag and drop** a link onto the window, **?** for keyboard shortcuts, **Ctrl+K** to jump to the link box, **Alt+1–6** to switch sections.
-- **Clearer downloads:** speed and time-left pills, a **Retry** button on failed items, and an optional **open folder when a download finishes** setting.
-- Every existing path was re-checked: single, playlist, batch, clip, converter, schedule, history, settings, extension, auto-update restart, folder-skip and duplicate handling.
-
-## Features
+## ✨ Features
 
 - **PEAK / 8K quality:** bit-exact 4K + 8K lossless video where available, with HDR support.
+- **Spotify support:** paste a Spotify playlist, album or track link — every track is found (exact count, pagination included) and downloads as maximum-quality 320 kbps MP3.
+- **Exact playlist count:** a playlist downloads exactly as many items as it contains, each at the real maximum quality.
+- **No image files, ever:** a thumbnail or a 2–5 second image file can never download instead of the real video or MP3.
 - **Studio MP3 audio:** 320 kbps MP3 extraction for music.
 - **Purpose presets:** PC best MP4, phone 720p, music MP3, and save-space 480p.
-- **Controlled downloads:** YouTube, Spotify, Instagram, Facebook and more — paste a link, check it, pick quality, download.
-- **Playlist and batch:** download whole playlists or many links at once.
+- **Playlist and batch:** download whole playlists or many links at once, with a live progress box and one-click cancel.
 - **Clip and converter:** trim clips and convert media without leaving the app.
-- **Schedule:** plan downloads for later, with history search to find past downloads.
+- **Schedule and history:** plan downloads for later, with history search to find past downloads.
 - **Clipboard friendly:** copy a link and the app offers to use it; Ctrl+V works anywhere in the window.
 - **Custom folders:** choose where each download goes, with duplicate handling.
 - **Browser extension:** send links from your browser straight to the app.
-- **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts itself after updating.
+- **Auto-update:** the app checks this repository's `version.json` and the latest release, and restarts into the new version.
 - **1-click installer** or a **portable** single-file edition — your choice.
 
-## Download
+### 📱 Android app (v1.3.8)
 
-| Edition | File | Link |
-| --- | --- | --- |
-| Installer (recommended) | `180HzDownloaderSetup.exe` | [Download Setup](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloaderSetup.exe) |
-| Portable | `180HzDownloader.exe` | [Download Portable](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader.exe) |
-| Linux .deb (Debian/Ubuntu) | `180hz-downloader_4.7.9_all.deb` | [Download .deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180hz-downloader_4.7.9_all.deb) |
-| Linux x64 | `180HzDownloader-linux-x64.tar.gz` | [Download Linux](https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest/download/180HzDownloader-linux-x64.tar.gz) |
+The Android app brings the same downloader to your phone with the **Terminal 180** interface — a fast black-green terminal UI with separate Home, Playlist, History, Settings and Guide sections:
 
-Latest release: https://github.com/tanjeem180hz/180hz_video-downloader/releases/latest
 
-Version info for auto-update: https://raw.githubusercontent.com/tanjeem180hz/180hz_video-downloader/main/version.json
 
-## Screenshots
+- **True maximum quality:** up to 8K (4320p) video where available, silent fallback to the best available quality.
+- **MP3 320K:** maximum-quality MP3 audio extraction.
+- **Playlist + Mix:** whole playlists with exact counts, Mix capped at 50.
+- **True cancel:** cancelling stops the download completely — no background retries.
+- **History:** past downloads with thumbnails, one tap to re-analyze.
+- **Auto-update:** the app checks for a new Android version and installs it in place.
+- **What's new in Android v1.3.8:** explicit DOWNLOAD button on every quality row, fast analyze, back handling, responsive layout, green terminal animation / ripple, playlist rules and polish, audit fixes. **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
 
-The app opens in its own window with a dark-studio interface: a sidebar for sections (download, playlist/batch, clip, converter, schedule, history, settings), purpose preset cards, a large link box with clipboard banner, and a downloads panel with speed/ETA pills and a status bar. Screenshots will be added here — the logo above shows the v3.8.0 amber-on-dark identity used across the app.
+## 🆕 What's New in v4.7.9
 
-## How to use
+- **One interface only:** the upper duplicate card is removed entirely; the lower card is the only downloading interface with realtime status.
+- **No false failure notification:** a completed file never sends a "Download failed" notification.
+- **Deep status/file-truth fixes** and **8K clip without re-encode**.
 
-1. Download the Setup or Portable edition above (Windows 10 / 11).
-2. Open 180Hz Downloader.
-3. Paste a video link with **Ctrl+V** (or drag and drop it onto the window).
-4. Pick a purpose preset or quality, then press **Enter** / Download.
-5. Find finished files in your chosen folder — or turn on "open folder when a download finishes" in Settings.
+## 🆕 What's New in v4.7.8
 
-## Support
+- **Video FAILED deep-fix:** a finished file on disk is always COMPLETED, never FAILED.
+- **One downloading interface** for a cleaner, consistent download view.
+- **Watchdog and long-title/path fixes** for more reliable downloads.
+
+## 🆕 What's New in v4.7.7
+
+- **CLEAR buttons** for REMAINING and FAILED/SKIPPED panels.
+- **Panels moved above History** for quicker access.
+- **Spotify search retry** with alternate queries.
+
+## 🆕 What's New in v4.7.6
+
+- **Download process restored (v4.5.1 era):** the smooth analyze-free download pipeline is back — no preflight probe, no stall watchdog, no merge rescue; progress is shown exactly as yt-dlp reports it.
+- Includes the v4.7.5 merge fix.
+
+## 🆕 What's New in v4.7.5
+
+- **Merge fix:** re-downloading a video whose completed file already exists returns that file instead of fighting over it during merge.
+- **Progress totals:** totals persist across merge retries, so progress no longer resets to a small audio-only total at 98%.
+- **Merge rescue:** manual merge rescue correctly identifies video/audio parts, and ETA never goes negative.
+- Includes the v4.7.4 realtime progress and smooth download fixes.
+
+## 🆕 What's New in v4.7.4 
+- **Realtime progress:** progress now updates in real time during downloads; the percentage never goes backwards and never freezes.
+- **Screenshot mismatch and failed download fixes:** duplicate concurrent same-video jobs are deduped, real title and formats are shown, the duplicate analyze card is hidden, and the quality list is honest.
+
+- **PREPARING first, then downloading:** all preparation finishes before the pure download phase.
+- **Honest progress:** DOWNLOADING shows the real aggregate percentage capped at 98%; MERGING and 99% appear only during the actual merge.
+- **No more sticking at 99%:** a 75-second stall watchdog resumes stuck downloads.
+- Includes the v4.7.3 smooth download fixes.
+- **📱 Android v1.3.8 — Terminal 180:** background download, open button, share auto-analyze, download path, thumbnail interface, fixed quality, faster analyze, notification %, download speed, monotonic %, playlist/Mix 50, cancel, history and auto-update. [Download the APK](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk).
+
+## ✅ Requirements
+
+- **Windows:** Windows 10/11 (64-bit). FFmpeg and yt-dlp are downloaded automatically on first run.
+- **Linux:** Python 3.9+ with Tkinter, plus FFmpeg — `sudo apt install ffmpeg python3-tk`. yt-dlp auto-downloads if missing.
+- **Android:** Android 7.0 (API 24) or newer. No extra setup — everything needed is inside the APK.
+- **Internet connection** for downloading media and for automatic updates.
+
+## 🔐 Verify Your Download
+
+Every release page lists the SHA256 checksum of each file. To check a download on Windows, run:
+
+```powershell
+Get-FileHash .\180HzDownloaderSetup.exe -Algorithm SHA256
+```
+
+On Linux:
+
+```bash
+sha256sum 180HzDownloader-linux-x64.tar.gz
+```
+
+The result should match the checksum shown on the [v4.7.9 release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.9).
+
+## 🛟 Support
 
 - Bugs and requests: use this repository's **Issues** tab.
 - Questions and ideas: use the **Discussions** tab.
 
-## License
+## 📄 License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<p align="center">Developed by <strong>180Hz</strong></p>
