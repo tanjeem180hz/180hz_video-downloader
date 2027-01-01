@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-blue?style=for-the-badge" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v4.7.11-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.11" />
+  <img src="https://img.shields.io/badge/Version-v4.7.12-D8FF3E?style=for-the-badge&logo=git&logoColor=black" alt="Version 4.7.12" />
   <img src="https://img.shields.io/badge/Max_Quality-8K_4320p_HDR-ff0055?style=for-the-badge&logo=youtube&logoColor=white" alt="8K Resolution" />
   <img src="https://img.shields.io/badge/Audio-320_kbps_MP3-a855f7?style=for-the-badge&logo=audiomack&logoColor=white" alt="320 kbps MP3" />
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License" />
@@ -16,23 +16,23 @@
 
 ## 📥 Download
 
-**[⬇️ Download desktop v4.7.11](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.11)**
+**[⬇️ Download desktop v4.7.12](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.12)**
 
-> **Desktop release: v4.7.11** — Best/WEBM downloads never falsely fail - finished file in folder is adopted as COMPLETED (any-age title scan with height/clip guards), Best/4K/8K always merge to mkv, and the real error cause now shows on the failure card instead of a bare Download Failed.
+> **Desktop release: v4.7.12** — YouTube PO-token fix - client chain is PO-token-free only (web_safari, tv, default), android_vr/web_embedded/mweb SABR clients removed, warnings never show as download errors; Best/4K/8K formats download without a PO token.
 
 | Platform | Download | Notes |
 |----------|----------|-------|
-| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.11/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
-| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.11/180HzDownloader.exe) | No install needed — just run it |
-| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.11/180HzDownloader-linux-x64.tar.gz) | Extract and run |
-| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.11_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.11/180hz-downloader_4.7.11_all.deb) | Install with your package manager |
+| 🪟 Windows (recommended) | [⬇️ 180HzDownloaderSetup.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.12/180HzDownloaderSetup.exe) | Installer with Start Menu shortcut |
+| 🪟 Windows (portable) | [⬇️ 180HzDownloader.exe](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.12/180HzDownloader.exe) | No install needed — just run it |
+| 🐧 Linux | [⬇️ 180HzDownloader-linux-x64.tar.gz](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.12/180HzDownloader-linux-x64.tar.gz) | Extract and run |
+| 🐧 Linux (Debian/Ubuntu) | [⬇️ 180hz-downloader_4.7.12_all.deb](https://github.com/tanjeem180hz/180hz_video-downloader/releases/download/v4.7.12/180hz-downloader_4.7.12_all.deb) | Install with your package manager |
 | Android (v1.3.8) | [APK](../../releases/download/android-v1.3.8/180HzDownloader-android-v1.3.8.apk)  | APK |
 
 ## 🚀 Installation
 
 ### Windows
 
-1. Download `180HzDownloaderSetup.exe` from the [v4.7.11 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.11).
+1. Download `180HzDownloaderSetup.exe` from the [v4.7.12 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.12).
 2. Run the installer and follow the setup steps.
 3. If Windows SmartScreen appears, click **More info → Run anyway** (the app is not code-signed yet).
 4. Launch **180Hz Downloader** from the Start Menu. FFmpeg and yt-dlp are downloaded automatically on first run — just wait for setup to finish.
@@ -41,7 +41,7 @@
 
 ### Linux
 
-1. Download `180hz-downloader_4.7.11_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [v4.7.11 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.11).
+1. Download `180hz-downloader_4.7.12_all.deb` (Debian/Ubuntu) or `180HzDownloader-linux-x64.tar.gz` from the [v4.7.12 release](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.12).
 2. Install the `.deb` with your package manager, or extract the tarball:
 
    ```bash
@@ -99,6 +99,10 @@ The Android app brings the same downloader to your phone with the **Terminal 180
 - **History:** past downloads with thumbnails, one tap to re-analyze.
 - **Auto-update:** the app checks for a new Android version and installs it in place.
 - **What's new in Android v1.3.8:** explicit DOWNLOAD button on every quality row, fast analyze, back handling, responsive layout, green terminal animation / ripple, playlist rules and polish, audit fixes. **Optimized + faster:** flat, lightweight UI, analyze cache and paste-to-analyze.
+
+## 🆕 What's New in v4.7.12
+
+- YouTube PO-token fix - client chain is PO-token-free only (web_safari, tv, default), android_vr/web_embedded/mweb SABR clients removed, warnings never show as download errors; Best/4K/8K formats download without a PO token.
 
 ## 🆕 What's New in v4.7.11
 
@@ -170,7 +174,7 @@ On Linux:
 sha256sum 180HzDownloader-linux-x64.tar.gz
 ```
 
-The result should match the checksum shown on the [v4.7.11 release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.11).
+The result should match the checksum shown on the [v4.7.12 release page](https://github.com/tanjeem180hz/180hz_video-downloader/releases/tag/v4.7.12).
 
 ## 🛟 Support
 
